@@ -1,0 +1,11 @@
+[functions.create-booking-checkout]
+verify_jwt = false
+
+[functions.verify-flutterwave-payment]
+verify_jwt = false
+
+[functions.flutterwave-webhook]
+verify_jwt = false
+
+[functions.submit-enquiry]
+verify_jwt = false
